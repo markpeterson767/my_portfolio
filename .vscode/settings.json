@@ -1,0 +1,9 @@
+{
+  "editor.formatOnSave": true,
+  "files.autoSave": "afterDelay",
+  "editor.defaultFormatter": null,
+  "workbench.colorTheme": "Visual Studio Dark",
+  "editor.formatOnPaste": true,
+  "editor.autoIndentOnPaste": true,
+  "material-icon-theme.activeIconPack": "angular"
+}
